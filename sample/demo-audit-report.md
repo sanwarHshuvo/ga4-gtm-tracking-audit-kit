@@ -2,8 +2,8 @@
 
 > **Demo only.** Example Home Store is not a real business. Every finding and number on this page is made up to show the format of the report. It is not client work.
 
-**Business:** Example Home Store (fictional online store)
-**Scope:** GA4, GTM and Google Ads
+- **Business:** Example Home Store (fictional online store)
+- **Scope:** GA4, GTM and Google Ads
 
 ## 1. Summary for the owner
 
