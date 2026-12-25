@@ -2,7 +2,9 @@
 
 A practical way to check whether the sales and enquiry numbers in Google Analytics 4 can be trusted before you make a budget decision.
 
-**Status:** version 1.0, December 2026. Ready to use. All sample data is made up.
+**Status:** version 1.1, December 2026. Ready to use. All sample data is made up.
+
+**[Download the Excel workbook](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit/raw/main/tracking-audit-workbook.xlsx)**. It also opens in Google Sheets.
 
 ## The problem
 
@@ -12,6 +14,7 @@ Many businesses decide where to spend their advertising budget from reports that
 
 | File | Use it to |
 | --- | --- |
+| [Excel workbook](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit/raw/main/tracking-audit-workbook.xlsx) | Work through the checks and the event plan in one place, with drop-down lists and an automatic summary |
 | [Audit checklist](checklist/tracking-audit-checklist.csv) | Work through 24 checks, each with a test, a reason and a priority |
 | [Event plan](templates/event-plan.csv) | Agree what is measured and when it should fire |
 | [Report template](templates/audit-report-template.md) | Explain the findings to an owner in plain language |
@@ -22,7 +25,7 @@ Many businesses decide where to spend their advertising budget from reports that
 
 ## How to use it
 
-1. Click **Code**, then **Download ZIP**, and open the checklist in Excel or Google Sheets.
+1. Download the [Excel workbook](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit/raw/main/tracking-audit-workbook.xlsx). For all files, click **Code**, then **Download ZIP**.
 2. Get read access to GA4, GTM and Google Ads. Do not share passwords.
 3. Test each item on the live site with Tag Assistant and GA4 DebugView. Record the result and the evidence.
 4. Mark each check Pass, Partial, Fail, Not tested or Not applicable. Never guess a result.
@@ -51,9 +54,13 @@ Checked on 25 December 2026:
 
 This kit is independent and is not affiliated with or endorsed by Google.
 
+## Related
+
+To decide what to do first, use the [Brand and Growth Clarity Kit](https://github.com/sanwarHshuvo/brand-growth-clarity-kit). To check local visibility, use the [Local SEO Audit Kit](https://github.com/sanwarHshuvo/local-seo-audit-kit).
+
 ## License and contact
 
-Free to use and adapt with credit under [CC BY 4.0](LICENSE).
+Free to use and adapt with credit under [CC BY 4.0](LICENSE). Suggested credit: "GA4 and GTM Tracking Audit Kit" by Sanwar H Shuvo, https://github.com/sanwarHshuvo.
 
 By **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
 [Website](https://www.sanwarhshuvo.com/) · [LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)
