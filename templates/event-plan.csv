@@ -1,0 +1,7 @@
+"Event name","When it should fire","Parameters to send","Required by Google","Key event","Business use","Tested on","Tested by"
+"view_item","Product page is shown","items, currency, value","currency when value is sent","No","Product page view step","",""
+"add_to_cart","Item is added to the cart","items, currency, value","currency when value is sent","No","Shows product interest","",""
+"begin_checkout","Checkout starts, from every entry point","items, currency, value","currency when value is sent","No","Shows where buyers leave","",""
+"add_payment_info","Payment details are submitted","items, currency, value, payment_type","currency when value is sent","No","Shows payment problems","",""
+"purchase","Order is confirmed","transaction_id, items, currency, value, tax, shipping","transaction_id and items. currency when value is sent","Yes","Main sales result. Value excludes tax and shipping","",""
+"generate_lead","Form is accepted by the server","currency, value, lead_source","currency when value is sent","Yes","Main enquiry result","",""
