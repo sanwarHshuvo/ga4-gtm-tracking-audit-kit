@@ -1,10 +1,10 @@
 # Tracking audit report
 
-**Business:** NAME
-**Website:** URL
-**Audit date:** DATE
-**Prepared by:** NAME
-**Accounts reviewed:** GA4, GTM, Google Ads (delete what was not reviewed)
+- **Business:** NAME
+- **Website:** URL
+- **Audit date:** DATE
+- **Prepared by:** NAME
+- **Accounts reviewed:** GA4, GTM, Google Ads (delete what was not reviewed)
 
 ## 1. Summary for the owner
 
