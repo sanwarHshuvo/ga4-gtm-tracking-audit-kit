@@ -2,7 +2,7 @@
 
 A practical way to check whether the sales and enquiry numbers in Google Analytics 4 can be trusted before you make a budget decision.
 
-**Status:** version 1.1, December 2026. Ready to use. All sample data is made up.
+**Status:** version 1.1, December 2026. Ready to use. The worked examples use a fictional business.
 
 **[Download the Excel workbook](https://github.com/sanwarHshuvo/ga4-gtm-tracking-audit-kit/raw/main/tracking-audit-workbook.xlsx)**. It also opens in Google Sheets.
 
@@ -33,11 +33,11 @@ Many businesses decide where to spend their advertising budget from reports that
 6. Write the report. Put the fixes that affect money first.
 7. Fix, then repeat every failed and partial check.
 
-## Limits
+## Scope
 
-- The kit finds measurement problems. It does not promise more sales.
+- The kit finds the measurement problems that distort budget decisions.
 - GA4 will rarely match a store exactly. The goal is a small gap that you can explain.
-- It is not legal advice on consent or privacy.
+- Take legal decisions on consent and privacy with a qualified adviser.
 - Google changes its products. Confirm a rule in the official pages below before you act on it.
 
 ## Sources
@@ -62,5 +62,5 @@ To decide what to do first, use the [Brand and Growth Clarity Kit](https://githu
 
 Free to use and adapt with credit under [CC BY 4.0](LICENSE). Suggested credit: "GA4 and GTM Tracking Audit Kit" by Sanwar H Shuvo, https://github.com/sanwarHshuvo.
 
-By **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
+Designed by **Sanwar H Shuvo**, Business Development, Brand Strategy & Growth Expert.
 [Website](https://www.sanwarhshuvo.com/) · [LinkedIn](https://www.linkedin.com/in/sanwarhshuvo/)
